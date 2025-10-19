@@ -16,7 +16,7 @@ struct ContentView: View {
                     NavigationLink(destination: DetaialView(animal: animal)){
                         HStack {
                             Image(animal.iconName)
-                            Text(animal.name)
+                            Text("動物の名前: \(animal.name)")
                         }
                     }
                     
