@@ -8,7 +8,6 @@ enum Animal: String, CaseIterable {
     case eagle
     case chicken
     case duck
-    //あとから1パターン追加させる
     
     static let mammals: [Animal] = [.cat, .cow, .wolf, .horse]
     static let birds: [Animal] = [.eagle, .chicken, .duck]
